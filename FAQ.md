@@ -12,4 +12,4 @@ Because streams are one-per-object. You should anyway recreate and replace every
 
 **But `cacert.pem` can be at Unicode path…**
 
-A dependent library, OpenSSL, supports. cURL itself does not.
+A dependent library, OpenSSL, supports Unicode. cURL itself does not.
