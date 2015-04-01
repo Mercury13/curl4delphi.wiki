@@ -1,6 +1,6 @@
 # About
 
-*How was curl4delphi created?*
+**How was curl4delphi created?**
 
 Curl4delphi was create for one private project that coped with a REST service. “Too clever” Indy “managed” to fail without apparent reason, so `curl.exe` became a temporary solution. In a weekend I wrote a wrapper for libcurl that later evolved into curl4delphi.
 
