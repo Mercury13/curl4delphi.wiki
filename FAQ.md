@@ -2,7 +2,7 @@
 
 **Why does `ICurl.Clone` keep input/output/header streams in such a state?**
 
-Because streams are one-per-object. You should recreate and replace everything that contains streams. **Warning**: including `ICurlForm` with file uploads — as cURL does not support Unicode, I’m forced to emulate it via `TFileStream`.
+Because streams are one-per-object. You should anyway recreate and replace everything that contains streams. **Warning**: including `ICurlForm` with file uploads — as cURL does not support Unicode, I’m forced to emulate it via `TFileStream`.
 
 **But `cacert.pem` can be at Unicode path…**
 
