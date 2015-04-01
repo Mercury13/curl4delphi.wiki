@@ -6,6 +6,8 @@ Curl4delphi is a simple non-visual libcurl binding for Embarcadero Delphi.
 * As light as possible. As cURL copies its string settings inside, I do not keep them in ICurl.
 * Based on ref-counted interfaces.
 
+Wiki will always lag behind, so the newest documentation is source code itself!
+
 # More links
 
 * [[FAQ]]
