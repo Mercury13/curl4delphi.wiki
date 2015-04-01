@@ -8,6 +8,12 @@ Curl4delphi is a simple non-visual libcurl binding for Embarcadero Delphi.
 
 Wiki will always lag behind, so the newest documentation is source code itself!
 
+# Where to get cURL DLLs?
+
+I use those.
+* x86: http://curl.haxx.se/gknw.net/7.40.0/dist-w32/curl-7.40.0-devel-mingw32.zip
+* x64: http://curl.haxx.se/gknw.net/7.40.0/dist-w64/curl-7.40.0-devel-mingw64.7z
+
 # More links
 
 * [[FAQ]]
