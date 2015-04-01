@@ -19,7 +19,7 @@ Warning: as wiki lags behind, some day newer version can appear at [cURL downloa
 # More links
 
 * [[FAQ]]
-* [[Raw library]]
+* [[Raw interface]]
 * [[ICurl]]
 * [[ICurlForm]]
 * [[ICurlSList]]
