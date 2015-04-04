@@ -16,16 +16,16 @@ Returns cURL handle.
 
 # Set options
 
-    procedure SetOpt(aOption : TCurlOffOption; aData : TCurlOff);  overload;
-    procedure SetOpt(aOption : TCurlOption; aData : pointer);  overload;
-    procedure SetOpt(aOption : TCurlIntOption; aData : NativeUInt);  overload;
-    procedure SetOpt(aOption : TCurlIntOption; aData : boolean);  overload;
-    procedure SetOpt(aOption : TCurlStringOption; aData : PAnsiChar);  overload;
-    procedure SetOpt(aOption : TCurlStringOption; aData : RawByteString);  overload;
-    procedure SetOpt(aOption : TCurlStringOption; aData : UnicodeString);  overload;
-    procedure SetOpt(aOption : TCurlSlistOption; aData : PCurlSList);  overload;
+    procedure SetOpt(aOption : TCurlOffOption; aData : TCurlOff);
+    procedure SetOpt(aOption : TCurlOption; aData : pointer);
+    procedure SetOpt(aOption : TCurlIntOption; aData : NativeUInt);
+    procedure SetOpt(aOption : TCurlIntOption; aData : boolean);
+    procedure SetOpt(aOption : TCurlStringOption; aData : PAnsiChar);
+    procedure SetOpt(aOption : TCurlStringOption; aData : RawByteString);
+    procedure SetOpt(aOption : TCurlStringOption; aData : UnicodeString);
+    procedure SetOpt(aOption : TCurlSlistOption; aData : PCurlSList);
               deprecated 'Use SetXXX instead: SetCustomHeaders, SetResolveList, etc.';
-    procedure SetOpt(aOption : TCurlPostOption; aData : PCurlHttpPost);  overload;
+    procedure SetOpt(aOption : TCurlPostOption; aData : PCurlHttpPost);
               deprecated 'Use SetForm or property Form instead.';
 
 Set an option.
