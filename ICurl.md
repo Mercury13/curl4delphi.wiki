@@ -12,4 +12,4 @@ The object will be auto-destructed, when all links to it disappear.
 
 `property Handle : TCurlHandle;`
 
- Returns 
+    Returns 
