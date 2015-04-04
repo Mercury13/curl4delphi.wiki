@@ -11,4 +11,5 @@ The object will be auto-destructed, when all links to it disappear.
 # Raw things
 
 `property Handle : TCurlHandle;`
+
  Returns 
