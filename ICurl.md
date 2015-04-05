@@ -50,7 +50,7 @@ The rawmost version. Set an option.
 These fucttions with `ICurlCustomSList`, `ICurlCustomForm` parameters copy reference to `v`. You are no longer allowed to change the object, but you can…
 * reassign the reference (ref-counting will automatically destroy `v` when it is no longer needed).
 * use the same object for another `ICurl`. The exception is `ICurlCustomForm` that involves streams; you should not assign it for two objects that operate simultaneously.
- * **Warning:** cURL is not Unicode-enabled. Thus, all file support is rewritten. It means: if the form involves the name of a disk file, it involves streams.
+ * **Warning:** cURL is not Unicode-enabled, see [[Unicode support]] for limitations.
 
 ```
 procedure SetRecvStream(aData : TStream; aFlags : TCurlStreamFlags);
@@ -64,7 +64,7 @@ Flag meaning:
 * `csfAutoRewind`: each `PerformNe` rewinds sender stream to 0, and sets receiver/header length to 0.
 * `csfAutoDestroy`: after reassignment or cURL destruction the stream automatically disappears.
 
-**Warning:** if you use custom streaming technology (i.e. not Delphi `TStream`) for forms, do not use `SetSendStream`. Instead call `SetOpt(CURLOPT_READFUCTION)` manually, and adhere to the same technology for sender stream (if it’s present). This is a cURL limitation.
+**Warning:** if you use custom streaming technology (i.e. not Delphi `TStream`) for forms, do not use `SetSendStream`. Instead call `SetOpt(CURLOPT_READFUCTION)` manually. This is a cURL limitation.
 
 # Misc. functions
 
