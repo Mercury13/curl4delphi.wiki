@@ -64,7 +64,7 @@ Flag meaning:
 * `csfAutoRewind`: each `PerformNe` rewinds sender stream to 0, and sets receiver/header length to 0.
 * `csfAutoDestroy`: after reassignment or cURL destruction the stream automatically disappears.
 
-**Warning:** if you use custom streaming technology (i.e. not Delphi `TStream`) for forms, do not use `SetSendStream`, instead call `SetOpt(CURLOPT_READFUCTION)` manually, and adhere to the same technology for sender stream (if it’s present). This is a cURL limitation.
+**Warning:** if you use custom streaming technology (i.e. not Delphi `TStream`) for forms, do not use `SetSendStream`. Instead call `SetOpt(CURLOPT_READFUCTION)` manually, and adhere to the same technology for sender stream (if it’s present). This is a cURL limitation.
 
 # Misc. functions
 
