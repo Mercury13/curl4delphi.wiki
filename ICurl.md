@@ -85,4 +85,4 @@ Return some information.
 
     function GetResponseCode : longint;
 
-Equivalent to GetInfo(CURLINFO_RESPONSE_CODE).
+Equivalent to `GetInfo(CURLINFO_RESPONSE_CODE)`.
