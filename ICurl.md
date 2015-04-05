@@ -56,7 +56,7 @@ These fucttions with `ICurlCustomSList`, `ICurlCustomForm` parameters copy refer
 
     procedure Perform;
 
-Performs the action. Actually does RaiseIf(PerformNe).
+Performs the action. Actually does `RaiseIf(PerformNe)`.
 
     function PerformNe : TCurlCode;
 
