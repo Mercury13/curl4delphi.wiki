@@ -6,7 +6,7 @@ So curl4delphi contains some emulation layer to circumvent this dire fact.
 
 1. `ICurlForm` that involve disk files keeps them open all the time.
 1. Every `ICurlForm` that involves disk files claims to contain streams. So your choice of streaming technologies for sending is limited to Delphi `TStream`. Fortunately, you are free to choose a streaming technology for receiving and header processing.
-1. If the form involves a disk file, `ICurl.Clone` renders the clone thread-unsafe.
+1. If the form involves any stream (including file streams), `ICurl.Clone` renders the clone thread-unsafe. You should recreate the form. To check whether you should recreate it, use `ICurl.Form.DoesUseStream`.
 
 # OpenSSL
 
