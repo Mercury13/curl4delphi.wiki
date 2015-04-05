@@ -14,7 +14,7 @@ I use those.
 * x86: http://curl.haxx.se/gknw.net/7.40.0/dist-w32/curl-7.40.0-devel-mingw32.zip
 * x64: http://curl.haxx.se/gknw.net/7.40.0/dist-w64/curl-7.40.0-devel-mingw64.7z
 
-Warning: as wiki lags behind, some day newer version can appear at [cURL download page](http://curl.haxx.se/download.html). I can only say that these versions are tested somehow.
+Warning: as wiki lags behind, some day newer version can appear at [cURL download page](http://curl.haxx.se/download.html). I can only say that I work with 7.40.0, and it is tested somehow.
 
 # More links
 
