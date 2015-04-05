@@ -50,4 +50,4 @@ The rawmost version. Set an option.
 …and some more with `ICurlCustomSList`, `ICurlCustomForm` parameters copy reference to `v`. You are no longer allowed to change the object, but you can…
 * reassign the reference (`ICurl` keeps one reference inside, protecting them from destruction).
 * use the same object for another `ICurl` or another option. The exception is `ICurlCustomForm's` that involve streams.
-** **Warning:** cURL is not Unicode-enabled. Thus, if the form involves file name, it involves streams.
+ * **Warning:** cURL is not Unicode-enabled. Thus, if the form involves file name, it involves streams.
