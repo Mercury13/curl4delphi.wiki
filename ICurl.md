@@ -51,3 +51,38 @@ These fucttions with `ICurlCustomSList`, `ICurlCustomForm` parameters copy refer
 * reassign the reference (ref-counting will automatically destroy `v` when it is no longer needed).
 * use the same object for another `ICurl`. The exception is `ICurlCustomForm` that involves streams; you should not assign it for two objects that operate simultaneously.
  * **Warning:** cURL is not Unicode-enabled. Thus, all file support is rewritten. It means: if the form involves the name of a disk file, it involves streams.
+
+# Misc. functions
+
+    procedure Perform;
+
+Performs the action. Actually does RaiseIf(PerformNe).
+
+    function PerformNe : TCurlCode;
+
+Performs the action w/o throwing an error. The user should process error codes for himself.
+
+    procedure RaiseIf(aCode : TCurlCode);
+
+Does nothing if aCode is OK; otherwise localizes the error message and throws an exception. Sometimes you’d like to process some errors in place w/o bulky try/except. Then you run PerformNe, manually process some errors, and do RaiseIf for everything else.
+
+    function Clone : ICurl;
+
+Makes an exact copy, e.g. for multithreading.
+
+**Warning:** Receiver, sender and header streams will be shared, but not auto-destroyed. Form, together with its streams, will be shared. So it is wise to replace all streams with unique copies for each clone.
+
+**Warning:** String lists assigned via `SetXXX` are shared and, as they are ref-counted, destroyed when the last reference disappears. For large objects assigned via `SetOpt` the programmer should bother for himself about destruction.
+
+# Get info
+
+    function GetInfo(aCode : TCurlLongInfo) : longint;  overload;
+    function GetInfo(aInfo : TCurlStringInfo) : PAnsiChar;  overload;
+    function GetInfo(aInfo : TCurlDoubleInfo) : double;  overload;
+    function GetInfo(aInfo : TCurlSListInfo) : PCurlSList;  overload;
+
+Return some information.
+
+    function GetResponseCode : longint;
+
+Equivalent to GetInfo(CURLINFO_RESPONSE_CODE).
