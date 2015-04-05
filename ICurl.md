@@ -30,7 +30,7 @@ Returns cURL handle.
 
 The rawmost version. Set an option.
 
-**Warning:** Which options are stored and which are referenced, read cURL documentation. In 7.40.0 string options are stored, and you may freely reassign them. SList, HttpPost and other objects are referenced and thus they should not disappear until `Perform` ends.
+**Warning:** Which options are copied and which are referenced, read cURL documentation. In 7.40.0 string options are copied, and you may freely reassign them. SList, HttpPost and other objects are referenced and thus they should not disappear until `Perform` ends.
 
     procedure SetUrl(aData : PAnsiChar/RawByteString/UnicodeString);
     procedure SetCaFile(aData : PAnsiChar/RawByteString/UnicodeString);
@@ -39,5 +39,7 @@ The rawmost version. Set an option.
 
     procedure SetCustomHeaders(v : ICurlCustomSList);
     procedure SetPostQuote(v : ICurlCustomSList);
+    ...
+    procedure SetForm(v : ICurlCustomForm);
 
-…and some more with `ICurlCustomSList` parameters store the `ICurlCustomSList` inside. If the object is mutable, you are no longer allowed to change it, but can freely reassign the reference, `ICurl` keeps it inside.
+…and some more with `ICurlCustomSList`, `ICurlCustomForm` parameters store the parameters inside. You are no longer allowed to change the object pointed by `v`, but you can freely reassign the reference. `ICurl` keeps it inside, protecting from destruction.
