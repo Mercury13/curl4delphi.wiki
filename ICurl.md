@@ -39,7 +39,12 @@ The rawmost version. Set an option.
 
     procedure SetCustomHeaders(v : ICurlCustomSList);
     procedure SetPostQuote(v : ICurlCustomSList);
-    ...
+    procedure SetTelnetOptions(v : ICurlCustomSList);
+    procedure SetPreQuote(v : ICurlCustomSList);
+    procedure SetHttp200Aliases(v : ICurlCustomSList);
+    procedure SetMailRcpt(v : ICurlCustomSList);
+    procedure SetResolveList(v : ICurlCustomSList);
+    procedure SetProxyHeader(v : ICurlCustomSList);
     procedure SetForm(v : ICurlCustomForm);
 
 …and some more with `ICurlCustomSList`, `ICurlCustomForm` parameters store the parameters inside. You are no longer allowed to change the object pointed by `v`, but you can freely reassign the reference. `ICurl` keeps it inside, protecting from destruction.
