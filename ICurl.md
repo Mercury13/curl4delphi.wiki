@@ -84,7 +84,7 @@ Does nothing if aCode is OK; otherwise localizes the error message and throws an
 
 Makes an exact copy, e.g. for multithreading.
 
-**Warning:** Receiver, sender and header streams will be shared, but not auto-destroyed. Form, together with its streams, will be shared. So it is wise to replace all streams with unique copies for each clone.
+**Warning:** Receiver, sender and header streams will be shared, but not auto-destroyed. Form, together with its streams, will be shared. So it is wise to replace all streams with unique copies for each clone. See also [[Unicode support]].
 
 **Warning:** String lists assigned via `SetXXX` are shared and, as they are ref-counted, destroyed when the last reference disappears. For large objects assigned via `SetOpt` the programmer should bother for himself about destruction.
 
