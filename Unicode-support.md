@@ -10,4 +10,4 @@ So curl4delphi contains some emulation layer to circumvent this dire fact.
 
 # OpenSSL
 
-Fortunately, OpenSSL supports Unicode. `CURLOPT_CAINFO` just accepts file name in UTF-8, that’s all.
+Fortunately, OpenSSL supports Unicode. `CURLOPT_CAINFO` just accepts file name in UTF-8, that’s all. `ICurl.SetCaFile` just encodes the filename into UTF-8 and passes it to cURL.
