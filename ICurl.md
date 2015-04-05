@@ -28,9 +28,9 @@ Returns cURL handle.
     procedure SetOpt(aOption : TCurlPostOption; aData : PCurlHttpPost);
               deprecated 'Use SetForm or property Form instead.';
 
-Set an option.
+The rawmost version. Set an option.
 
-**Warning:** String options are stored, and you may freely reassign them. SList, HttpPost and other objects are not stored, the you should store them for yourself.
+**Warning:** Which options are stored, and which are referenced, read cURL documentation. In 7.40.0 string options are stored, and you may freely reassign them. SList, HttpPost and other objects are referenced and thus they should not disappear until `Perform` ends.
 
     procedure SetUrl(aData : PAnsiChar/RawByteString/UnicodeString);
     procedure SetCaFile(aData : PAnsiChar/RawByteString/UnicodeString);
