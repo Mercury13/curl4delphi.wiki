@@ -4,7 +4,7 @@
 
 # Creation and destruction
 
-To create `ICurl`, call `CurlGet` from Curl.Easy unit.
+To create `ICurl`, call `CurlGet` from `Curl.Easy` unit.
 
 The object will be auto-destructed, when all links to it disappear.
 
