@@ -6,7 +6,7 @@
 
 To create `ICurl`, call `CurlGet` from `Curl.Easy` unit.
 
-The object will be auto-destructed, when all links to it disappear.
+The object is ref-counted, and it will be auto-destructed when all links to it disappear.
 
 # Raw things
 
