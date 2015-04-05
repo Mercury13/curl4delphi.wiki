@@ -2,11 +2,11 @@
 
 So curl4delphi contains some emulation layer to circumvent this dire fact.
 
-== What does it mean? ==
+# What does it mean?
 
 1. `ICurlForm` that uploads files keeps them open all the time.
 1. Every `ICurlForm` that uploads files claims to contain streams. So your choice of streaming technologies for sending is limited to Delphi `TStream`. Fortunately, you are free to choose a streaming technology for receiving and header processing.
 
-== OpenSSL ==
+# OpenSSL
 
 Fortunately, OpenSSL supports Unicode. `CURLOPT_CAINFO` just accepts file name in UTF-8, that’s all.
