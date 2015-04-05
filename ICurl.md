@@ -48,6 +48,6 @@ The rawmost version. Set an option.
     procedure SetForm(v : ICurlCustomForm);
 
 …and some more with `ICurlCustomSList`, `ICurlCustomForm` parameters copy reference to `v`. You are no longer allowed to change the object, but you can…
-* reassign the reference (`ICurl` keeps one reference inside, protecting them from destruction).
+* reassign the reference (ref-counting will automatically destroy `v` when it is no longer needed).
 * use the same object for another `ICurl`. The exception is `ICurlCustomForm` that involves streams; you should not assign it for two objects that operate simultaneously.
  * **Warning:** cURL is not Unicode-enabled. Thus, all file support is rewritten. It means: if the form involves the name of a disk file, it involves streams.
