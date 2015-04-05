@@ -47,4 +47,4 @@ The rawmost version. Set an option.
     procedure SetProxyHeader(v : ICurlCustomSList);
     procedure SetForm(v : ICurlCustomForm);
 
-…and some more with `ICurlCustomSList`, `ICurlCustomForm` parameters store the parameters inside. You are no longer allowed to change the object pointed by `v`, but you can freely reassign the reference. `ICurl` keeps it inside, protecting from destruction.
+…and some more with `ICurlCustomSList`, `ICurlCustomForm` parameters copy reference to `v`. You are no longer allowed to change the object pointed by `v`, but you can freely reassign the reference. `ICurl` keeps it inside, protecting from destruction.
