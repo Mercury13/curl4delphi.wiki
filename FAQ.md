@@ -13,3 +13,9 @@ Because streams are one-per-object. You should anyway recreate and replace every
 **But `cacert.pem` can be at Unicode path…**
 
 A dependent library, OpenSSL, supports Unicode. cURL itself does not.
+
+# Localization
+
+**Why don’t you localize `ICurlForm` errors?**
+
+Because they are programming overlooks, not programmer-independent runtime problems.
