@@ -2,7 +2,7 @@
 
 **1) How was curl4delphi created?**
 
-**2) But Delphi has Indy…**
+**2) But there’s Indy in Delphi…**
 
 Curl4delphi was created for one private project that coped with a REST service. “Too clever” Indy “managed” to fail without apparent reason, so `curl.exe` became a temporary solution. In a weekend I wrote a wrapper for libcurl that later evolved into curl4delphi.
 
