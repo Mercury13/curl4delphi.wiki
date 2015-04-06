@@ -1,1 +1,1 @@
-cURL documentation • © Mikhail Merkuryev • CC-BY license
+cURL documentation • © Mikhail Merkuryev • MIT license
