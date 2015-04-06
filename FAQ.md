@@ -18,4 +18,6 @@ A dependent library, OpenSSL, supports Unicode. cURL itself does not.
 
 **Why don’t you localize `ICurlForm` errors?**
 
-Because they are programming overlooks, not programmer-independent runtime problems.
+Because only one of them — not enough memory — is a programmer-independent runtime problem. The rest are programming overlooks.
+
+In some languages (Java) there was a concept named checked exceptions. It mostly proved wrong (no one knowns which exceptions the callback throws), but that’s not the matter. Every line code that contains division can divide by 0, every line of code that allocates something can run out of memory, every line of code that uses `operator[]` can exceed the range. Such exceptions can not be checked by definition — and if they occur, the program is probably in a great trouble.
