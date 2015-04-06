@@ -47,8 +47,8 @@ The rawmost version. Set an option.
     procedure SetProxyHeader(v : ICurlCustomSList);
     procedure SetForm(v : ICurlCustomForm);
 
-These fucttions with `ICurlCustomSList`, `ICurlCustomForm` parameters copy reference to `v`. You are no longer allowed to change the object, but you can…
-* reassign the reference (ref-counting will automatically destroy `v` when it is no longer needed).
+These functions with `ICurlCustomSList`, `ICurlCustomForm` parameters copy reference to `v`. You are no longer allowed to change the object, but you can…
+* lose track of `v` (ref-counting will automatically destroy it).
 * use the same object for another `ICurl`. The exception is `ICurlCustomForm` that involves streams; you should not assign it for two objects that operate simultaneously.
  * **Warning:** cURL is not Unicode-enabled, see [[Unicode support]] for limitations.
 
