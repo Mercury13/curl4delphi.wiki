@@ -4,7 +4,7 @@
 
 **2) But there’s Indy in Delphi…**
 
-Curl4delphi was created for one private project that coped with a REST service. “Too clever” Indy “managed” to fail without apparent reason, so `curl.exe` became a temporary solution. In a weekend I wrote a wrapper for libcurl that later evolved into curl4delphi.
+Curl4delphi was created for one private project that coped with a REST service. “Too clever” Indy “managed” to fail without apparent reason and (in older versions) hid 400/403 bodies without a chance to retrieve them. So `curl.exe` became a temporary solution for failed requests. In a weekend I wrote a wrapper for libcurl that later evolved into curl4delphi.
 
 Of course, I didn’t discard Indy forever, and HMAC authentication for that service is taken from Indy.
 
