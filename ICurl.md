@@ -51,6 +51,7 @@ These functions with `ICurlCustomSList`, `ICurlCustomForm` parameters copy refer
 * lose track of `v` (ref-counting will automatically destroy it).
 * use the same object for another `ICurl`. The exception is `ICurlCustomForm` that involves streams; you should not assign it for two objects that operate simultaneously.
  * **Warning:** cURL is not Unicode-enabled, see [[Unicode support]] for limitations.
+ * **Warning:** `SetForm` and `SetSendStream` are mutually-exclusive; when you assign one, you lose other.
 
 ```
 procedure SetRecvStream(aData : TStream; aFlags : TCurlStreamFlags);
