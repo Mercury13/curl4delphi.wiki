@@ -2,6 +2,7 @@
 
 Curl4delphi is a simple non-visual libcurl binding for Embarcadero Delphi.
 * Supports Delphi XE2+; no legacy ANSI versions. By the way, it was created because all known bindings are designed for old ANSI Delphi.
+* Type-safe. cURL relies on CURLoption, etc. to detect types, I added another layer, separate enums for separate types.
 * No C++ Builder in mind. Of course, Pascal → C++ converter works, but patterns of C++ code are different, and, after all, you can use raw C interface or take any C++ binding.
 * Windows only. I don’t know what to do with MacOS, and, of course, mobile platforms do not support C code (which is cURL).
 * As light as possible. As cURL copies its string settings inside, I do not keep them in ICurl.
