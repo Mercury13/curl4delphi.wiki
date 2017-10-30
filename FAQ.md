@@ -8,7 +8,7 @@ Curl4delphi was created for one private project that coped with a REST service. 
 
 Of course, I didn’t discard Indy for political reasons, and HMAC authentication for that service still uses Indy.
 
-Many of us use obsolete Delphi, as it makes smaller EXEs. That Indy does not even connect to some HTTP files.
+Many of us use obsolete Delphi, as it makes smaller EXEs. That Indy does not even connect to some HTTPS sites.
 
 # Streams
 
