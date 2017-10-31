@@ -8,6 +8,8 @@ For handles (pointers to unknown structs): `CURL*` → `HCurl` and so on. H = ha
 
 For callbacks: `curl_lock_function` → `EvCurlLock` and so on. Ev = event.
 
+`curl_socket_t` → `TSocket`. Just an exception.
+
 For other types: `CURLcode` → `TCurlCode`, `curl_httppost *` → `PCurlHttpPost` and so on.
 
 # From C to Pascal: functions
