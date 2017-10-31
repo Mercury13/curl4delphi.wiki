@@ -10,7 +10,22 @@ Of course, I didn’t discard Indy for political reasons, and HMAC authenticatio
 
 Many of us use obsolete Delphi, as it makes smaller EXEs. That Indy does not even connect to some HTTPS sites.
 
-# Streams
+# Raw interface
+
+** Why does `curl_formadd` work with `PAnsiChar`, not with untyped pointers? **
+
+For easier passing of strings. See `RawHttp\APlusB_Post` example.
+
+# Wrappers
+
+**Why don’t you localize `ICurlForm` errors?**
+
+**Why no `ICurlForm.AddNe` and so on?**
+
+
+Because only one of them — not enough memory — is a programmer-independent runtime problem. The rest are programming overlooks.
+
+In some languages (Java) there is a concept named checked exceptions. It mostly proved wrong (no one knows which exceptions the callback throws), but that’s not the matter. Every line that contains division can divide by 0, every line that allocates something can run out of memory, every line that uses `operator[]` can exceed the range. Such exceptions can not be checked by definition — and if they occur, the program is probably in a great trouble. All `ICurlForm` errors belong to this type, and, in my opinion, there’s no point to localize them.
 
 **Why does `ICurl.Clone` keep input/output/header streams in such a state?**
 
@@ -19,21 +34,3 @@ Because streams are one-per-object. You should anyway recreate and replace every
 **But `cacert.pem` can be at Unicode path…**
 
 A dependent library, OpenSSL, supports Unicode. cURL itself does not.
-
-# Localization
-
-**Why don’t you localize `ICurlForm` errors?**
-
-Because only one of them — not enough memory — is a programmer-independent runtime problem. The rest are programming overlooks.
-
-In some languages (Java) there is a concept named checked exceptions. It mostly proved wrong (no one knows which exceptions the callback throws), but that’s not the matter. Every line that contains division can divide by 0, every line that allocates something can run out of memory, every line that uses `operator[]` can exceed the range. Such exceptions can not be checked by definition — and if they occur, the program is probably in a great trouble. All `ICurlForm` errors belong to this type, and, in my opinion, there’s no point to localize them.
-
-# Interface
-
-**Why no `ICurlForm.AddNe` and so on?**
-
-See _Why don’t you localize `ICurlForm` errors?_ above.
-
-** Why does `curl_formadd` work with `PAnsiChar`, not with untyped pointers? **
-
-For easier passing of strings. See `RawHttp\APlusB_Post` example.
