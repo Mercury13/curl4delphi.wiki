@@ -14,7 +14,7 @@ For other types: `CURLcode` → `TCurlCode`, `curl_httppost *` → `PCurlHttpPos
 
 # From C to Pascal: functions
 
-Straightforward, with two exceptions.
+Straightforward, with three exceptions.
 
 1) `curl_easy_setopt` is type-safe. For raw unsafe function see `curl_easy_setopt_initial`.
 
