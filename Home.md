@@ -21,6 +21,7 @@ Warning: as wiki lags behind, some day newer version can appear at [cURL downloa
 # More links
 
 * [[FAQ]]
+* [[Unicode support]]
 * [[Raw interface]]
 * [[ICurl]]
 * [[ICurlForm]]
