@@ -12,7 +12,7 @@ Many of us use obsolete Delphi, as it makes smaller EXEs. That Indy does not eve
 
 # Raw interface
 
-** Why does `curl_formadd` work with `PAnsiChar`, not with untyped pointers? **
+**Why does `curl_formadd` work with `PAnsiChar`, not with untyped pointers?**
 
 For easier passing of strings. See `RawHttp\APlusB_Post` example.
 
