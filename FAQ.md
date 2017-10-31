@@ -18,10 +18,9 @@ For easier passing of strings. See `RawHttp\APlusB_Post` example.
 
 # Wrappers
 
-**Why don’t you localize `ICurlForm` errors?**
+**1) Why no `ICurlForm.AddNe` and so on?**
 
-**Why no `ICurlForm.AddNe` and so on?**
-
+**2) Why don’t you localize `ICurlForm` errors?**
 
 Because only one of them — not enough memory — is a programmer-independent runtime problem. The rest are programming overlooks.
 
