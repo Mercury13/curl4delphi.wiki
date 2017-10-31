@@ -22,9 +22,9 @@ A dependent library, OpenSSL, supports Unicode. cURL itself does not.
 
 # Localization
 
-**Why don’t you localize `ICurlForm` errors?**
-
 **Why no `ICurlForm.AddNe` and so on?**
+
+**Why don’t you localize `ICurlForm` errors?**
 
 Because only one of them — not enough memory — is a programmer-independent runtime problem. The rest are programming overlooks.
 
