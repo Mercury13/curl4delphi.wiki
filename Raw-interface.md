@@ -2,11 +2,13 @@
 `uses Curl.Lib;`
 
 **From C to Pascal: types**
+
 For handles (pointers to unknown structs): `CURL*` → `HCurl` and so on. H = handle.
 For callbacks: `curl_lock_function` → `EvCurlLock`. Ev = event.
 For other types: `CURLcode` → `TCurlCode`, `curl_httppost *` → `PCurlHttpPost` and so on.
 
 **From C to Pascal: functions**
+
 Straightforward, with two exceptions.
 
 1) `curl_easy_setopt` is type-safe. For raw unsafe function see `curl_easy_setopt_initial`.
