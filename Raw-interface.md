@@ -6,7 +6,7 @@
 
 For handles (pointers to unknown structs): `CURL*` → `HCurl` and so on. H = handle.
 
-For callbacks: `curl_lock_function` → `EvCurlLock`. Ev = event.
+For callbacks: `curl_lock_function` → `EvCurlLock` and so on. Ev = event.
 
 For other types: `CURLcode` → `TCurlCode`, `curl_httppost *` → `PCurlHttpPost` and so on.
 
