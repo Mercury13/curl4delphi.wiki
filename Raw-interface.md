@@ -23,3 +23,7 @@ Straightforward, with three exceptions.
 Sorry, but to use new >2G files in x86, you need to use that initial mistake-prone function. Arrays do not support them, and I don’t know how to write something type-safe.
 
 3) `curl_easy_getinfo` is type-safe. For raw unsafe function see `curl_easy_getinfo_initial`.
+
+# Utility functions
+
+`ProxyFromIe` is a function that gets HTTP proxy from Internet Explorer.
