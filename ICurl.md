@@ -30,7 +30,7 @@ Returns cURL handle.
 
 The rawmost version. Set an option.
 
-**Warning:** Which options are copied and which are referenced, read cURL documentation. In 7.40.0 string options are copied, and you may freely reassign them. SList, HttpPost and other objects are referenced and thus they should not disappear until `Perform` ends.
+**Warning:** Which options are copied and which are referenced, read cURL documentation. In 7.56.1 string options are copied, and you may freely reassign them. SList, HttpPost and other objects are referenced and thus they should not disappear until `Perform` ends.
 
     procedure SetUrl(aData : PAnsiChar/RawByteString/UnicodeString);
     procedure SetCaFile(aData : PAnsiChar/RawByteString/UnicodeString);
