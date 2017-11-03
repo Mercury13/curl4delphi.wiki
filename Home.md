@@ -19,6 +19,10 @@ I use those.
 * x64: https://bintray.com/artifact/download/vszakats/generic/curl-7.56.1-win64-mingw.7z
 * OpenSSL (from 1.1.0 branch): https://slproweb.com/products/Win32OpenSSL.html
 
+“Light” OpenSSL is enough, you need libcrypto, libssl and mcvcr120.
+
+ZLIB is compiled into cURL by Viktor Szakáts and unneeded as separate DLL, but versions from other contributors may require it.
+
 Warning: as wiki lags behind, some day newer version can appear at [cURL download page](http://curl.haxx.se/download.html). I can only say that I work with 7.56.1, and it is tested somehow.
 
 # More links
