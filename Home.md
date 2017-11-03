@@ -19,7 +19,7 @@ I use those.
 * x64: https://bintray.com/artifact/download/vszakats/generic/curl-7.56.1-win64-mingw.7z
 * OpenSSL (from 1.1.0 branch): https://slproweb.com/products/Win32OpenSSL.html
 
-“Light” OpenSSL is enough, you need libcrypto, libssl and mcvcr120.
+“Light” OpenSSL is enough, you need libcrypto, libssl and mcvcr120. **Warning**: install DLLs into OpenSSL binaries directory, they are easier to find, and you’ll forget nothing while deploying your software.
 
 ZLIB is compiled into cURL by Viktor Szakáts and unneeded as separate DLL, but versions from other contributors may require it.
 
