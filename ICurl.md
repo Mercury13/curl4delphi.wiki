@@ -95,7 +95,7 @@ Equivalent to `SetRecvStream(TRawByteStream.Create, [csfAutoRewind, csfAutoDestr
 
 If receiving stream is `TRawByteStream`, returns its contents. Otherwise throws an exception.
 
-Of course, do not forget `Perform`, it will do all cURL’s job.
+Of course, do not forget `Perform` between these functions, it will do all cURL’s job.
 
 # Misc. functions
 
