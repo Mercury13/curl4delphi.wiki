@@ -47,6 +47,7 @@ The rawmost version. Set an option.
 
 …and many-many more with string/bool/int parameters are equivalent to corresponding SetOpt.
 
+    function SetForm(aForm : ICurlCustomForm) : ICurl;
     function SetCustomHeaders(v : ICurlCustomSList) : ICurl;
     function SetPostQuote(v : ICurlCustomSList) : ICurl;
     function SetTelnetOptions(v : ICurlCustomSList) : ICurl;
