@@ -85,7 +85,7 @@ Flag meaning:
 
 # Simple string API
 
-Most cURL applications work with small bodies (up to 1M), and string reallocation does not matter. In such a case you don’t need to create streams by yourself.
+Most cURL applications work with small bodies (up to 1M), and optimized memory allocation does not matter. In such a case you don’t need to create streams by yourself.
 
     function SwitchRecvToString : ICurl;
 
