@@ -65,7 +65,9 @@ These functions with `ICurlCustomSList`, `ICurlCustomForm` parameters copy refer
  * **Warning:** cURL is not Unicode-enabled, see [[Unicode support]] for limitations.
  * **Warning:** `SetForm` and `SetSendStream` are mutually-exclusive; when you assign one, you lose other.
 
+```
     function SetProxyFromIe : ICurl;
+```
 
 Sets HTTP proxy server from Internet Explorer.
 
