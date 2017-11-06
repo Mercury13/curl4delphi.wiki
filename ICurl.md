@@ -16,42 +16,58 @@ Returns cURL handle.
 
 # Set options
 
-    procedure SetOpt(aOption : TCurlOffOption; aData : TCurlOff);
-    procedure SetOpt(aOption : TCurlOption; aData : pointer);
-    procedure SetOpt(aOption : TCurlIntOption; aData : NativeUInt);
-    procedure SetOpt(aOption : TCurlIntOption; aData : boolean);
-    procedure SetOpt(aOption : TCurlStringOption; aData : PAnsiChar);
-    procedure SetOpt(aOption : TCurlStringOption; aData : RawByteString);
-    procedure SetOpt(aOption : TCurlStringOption; aData : UnicodeString);
-    procedure SetOpt(aOption : TCurlSlistOption; aData : PCurlSList);
+    function SetOpt(aOption : TCurlOffOption; aData : TCurlOff) : ICurl;
+    function SetOpt(aOption : TCurlOption; aData : pointer) : ICurl;
+    function SetOpt(aOption : TCurlIntOption; aData : NativeUInt) : ICurl;
+    function SetOpt(aOption : TCurlIntOption; aData : boolean) : ICurl;
+    function SetOpt(aOption : TCurlStringOption; aData : PAnsiChar) : ICurl;
+    function SetOpt(aOption : TCurlStringOption; aData : RawByteString) : ICurl;
+    function SetOpt(aOption : TCurlStringOption; aData : UnicodeString) : ICurl;
+    function SetOpt(aOption : TCurlProxyTypeOption; aData : TCurlProxyType) : ICurl;
+    function SetOpt(aOption : TCurlUseSslOption; aData : TCurlUseSsl) : ICurl;
+    function SetOpt(aOption : TCurlFtpMethodOption; aData : TCurlFtpMethod) : ICurl;
+    function SetOpt(aOption : TCurlIpResolveOption; aData : TCurlIpResolve) : ICurl;
+    function SetOpt(aOption : TCurlRtspSeqOption; aData : TCurlRtspSeq) : ICurl;
+    function SetOpt(aOption : TCurlNetRcOption; aData : TCurlNetrc) : ICurl;
+    function SetOpt(aOption : TCurlSslVersionOption; aData : TCurlSslVersion) : ICurl;
+    function SetOpt(aOption : TCurlSlistOption; aData : PCurlSList) : ICurl;
               deprecated 'Use SetXXX instead: SetCustomHeaders, SetResolveList, etc.';
-    procedure SetOpt(aOption : TCurlPostOption; aData : PCurlHttpPost);
+    function SetOpt(aOption : TCurlPostOption; aData : PCurlHttpPost) : ICurl;
               deprecated 'Use SetForm or property Form instead.';
 
 The rawmost version. Set an option.
 
 **Warning:** Which options are copied and which are referenced, read cURL documentation. In 7.56.1 string options are copied, and you may freely reassign them. SList, HttpPost and other objects are referenced and thus they should not disappear until `Perform` ends.
 
-    procedure SetUrl(aData : PAnsiChar/RawByteString/UnicodeString);
-    procedure SetCaFile(aData : PAnsiChar/RawByteString/UnicodeString);
+    function SetUrl(aData : PAnsiChar/RawByteString/UnicodeString) : ICurl;
+    function SetCaFile(aData : PAnsiChar/RawByteString/UnicodeString) : ICurl;
+    function SetUserAgent(aData : PAnsiChar/RawByteString/UnicodeString) : ICurl;
+    function SetSslVerifyHost(aData : TCurlVerifyHost) : ICurl;
+    function SetSslVerifyPeer(aData : boolean) : ICurl;
 
 …and many-many more with string/bool/int parameters are equivalent to corresponding SetOpt.
 
-    procedure SetCustomHeaders(v : ICurlCustomSList);
-    procedure SetPostQuote(v : ICurlCustomSList);
-    procedure SetTelnetOptions(v : ICurlCustomSList);
-    procedure SetPreQuote(v : ICurlCustomSList);
-    procedure SetHttp200Aliases(v : ICurlCustomSList);
-    procedure SetMailRcpt(v : ICurlCustomSList);
-    procedure SetResolveList(v : ICurlCustomSList);
-    procedure SetProxyHeader(v : ICurlCustomSList);
-    procedure SetForm(v : ICurlCustomForm);
+    function SetCustomHeaders(v : ICurlCustomSList) : ICurl;
+    function SetPostQuote(v : ICurlCustomSList) : ICurl;
+    function SetTelnetOptions(v : ICurlCustomSList) : ICurl;
+    function SetQuote(v : ICurlCustomSList) : ICurl;
+    function SetPreQuote(v : ICurlCustomSList) : ICurl;
+    function SetHttp200Aliases(v : ICurlCustomSList) : ICurl;
+    function SetMailRcpt(v : ICurlCustomSList) : ICurl;
+    function SetResolveList(v : ICurlCustomSList) : ICurl;
+    function SetProxyHeader(v : ICurlCustomSList) : ICurl;
+    function SetConnectTo(v : ICurlCustomSlist) : ICurl;
 
 These functions with `ICurlCustomSList`, `ICurlCustomForm` parameters copy reference to `v`. You are no longer allowed to change the object, but you can…
 * lose track of `v` (ref-counting will automatically destroy it).
 * use the same object for another `ICurl`. The exception is `ICurlCustomForm` that involves streams; you should not assign it for two objects that operate simultaneously.
  * **Warning:** cURL is not Unicode-enabled, see [[Unicode support]] for limitations.
  * **Warning:** `SetForm` and `SetSendStream` are mutually-exclusive; when you assign one, you lose other.
+
+    function SetProxyFromIe : ICurl;
+
+Sets HTTP proxy server from Internet Explorer.
+
 
 ```
 procedure SetRecvStream(aData : TStream; aFlags : TCurlStreamFlags);
@@ -91,13 +107,28 @@ Makes an exact copy, e.g. for multithreading.
 
 # Get info
 
-    function GetInfo(aCode : TCurlLongInfo) : longint;  overload;
-    function GetInfo(aInfo : TCurlStringInfo) : PAnsiChar;  overload;
-    function GetInfo(aInfo : TCurlDoubleInfo) : double;  overload;
-    function GetInfo(aInfo : TCurlSListInfo) : PCurlSList;  overload;
+    function GetInfo(aCode : TCurlLongInfo) : longint;
+    function GetInfo(aInfo : TCurlStringInfo) : PAnsiChar;
+    function GetInfo(aInfo : TCurlDoubleInfo) : double;
+    function GetInfo(aInfo : TCurlSListInfo) : PCurlSList;
+    function GetInfo(aInfo : TCurlOffInfo) : TCurlOff;
+    function GetInfo(aInfo : TCurlPtrInfo) : pointer;
+    function GetInfo(aInfo : TCurlSocketInfo) : TCurlSocket;
+    function GetInfo(aInfo : TCurlDoubleInfoDeprecated) : double;
+          deprecated 'Use TCurlOffInfo version';
 
 Return some information.
 
-    function GetResponseCode : longint;
+    function ResponseCode : longint;
 
 Equivalent to `GetInfo(CURLINFO_RESPONSE_CODE)`.
+
+    function SwitchRecvToString : ICurl;
+
+Equivalent to `SetRecvStream(TRawByteStream.Create, [csfAutoRewind, csfAutoDestroy])`.
+
+Most cURL applications work with small bodies (up to 1M), and string reallocation does not matter. In such a case you can use simper API consisting of `SwitchRecvToString` and `ResponseBody`.
+
+    function ResponseBody : RawByteString;
+
+If receiving stream is `TRawByteStream`, returns its contents. Otherwise throws an exception.
