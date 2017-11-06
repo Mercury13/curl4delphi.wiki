@@ -85,11 +85,11 @@ Flag meaning:
 
 # Simple string API
 
+Most cURL applications work with small bodies (up to 1M), and string reallocation does not matter. In such a case you don’t need to create streams by yourself.
+
     function SwitchRecvToString : ICurl;
 
 Equivalent to `SetRecvStream(TRawByteStream.Create, [csfAutoRewind, csfAutoDestroy])`.
-
-Most cURL applications work with small bodies (up to 1M), and string reallocation does not matter. In such a case you can use simper API consisting of `SwitchRecvToString` and `ResponseBody`.
 
     function ResponseBody : RawByteString;
 
