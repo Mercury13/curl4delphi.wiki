@@ -66,7 +66,7 @@ These functions with `ICurlCustomSList`, `ICurlCustomForm` parameters copy refer
  * **Warning:** `SetForm` and `SetSendStream` are mutually-exclusive; when you assign one, you lose other.
 
 ```
-    function SetProxyFromIe : ICurl;
+function SetProxyFromIe : ICurl;
 ```
 
 Sets HTTP proxy server from Internet Explorer.
