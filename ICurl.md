@@ -83,6 +83,20 @@ Flag meaning:
 
 **Warning:** `SetSendStream` and `SetForm` are mutually-exclusive. If you assign one, the other will be unassigned (and probably destroyed).
 
+# Simple string API
+
+    function SwitchRecvToString : ICurl;
+
+Equivalent to `SetRecvStream(TRawByteStream.Create, [csfAutoRewind, csfAutoDestroy])`.
+
+Most cURL applications work with small bodies (up to 1M), and string reallocation does not matter. In such a case you can use simper API consisting of `SwitchRecvToString` and `ResponseBody`.
+
+    function ResponseBody : RawByteString;
+
+If receiving stream is `TRawByteStream`, returns its contents. Otherwise throws an exception.
+
+Of course, do not forget `Perform`, it will do all cURL’s job.
+
 # Misc. functions
 
     procedure Perform;
@@ -122,13 +136,3 @@ Return some information.
     function ResponseCode : longint;
 
 Equivalent to `GetInfo(CURLINFO_RESPONSE_CODE)`.
-
-    function SwitchRecvToString : ICurl;
-
-Equivalent to `SetRecvStream(TRawByteStream.Create, [csfAutoRewind, csfAutoDestroy])`.
-
-Most cURL applications work with small bodies (up to 1M), and string reallocation does not matter. In such a case you can use simper API consisting of `SwitchRecvToString` and `ResponseBody`.
-
-    function ResponseBody : RawByteString;
-
-If receiving stream is `TRawByteStream`, returns its contents. Otherwise throws an exception.
