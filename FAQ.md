@@ -24,7 +24,7 @@ For easier passing of strings. See `RawHttp\APlusB_Post` example.
 
 Because only one of them — not enough memory — is a programmer-independent runtime problem. The rest are programming overlooks.
 
-In some languages (Java) there is a concept named checked exceptions. It mostly proved wrong (no one knows which exceptions the callback throws), but that’s not the matter. Every line that contains division can divide by 0, every line that allocates something can run out of memory, every line that uses `operator[]` can exceed the range. Such exceptions can not be checked by definition (and Java does not) — and if they occur, the program is probably in a great trouble. All `ICurlForm` errors belong to this type, and, in my opinion, there’s no point to localize them.
+In some languages (Java) there is a concept named checked exceptions. It mostly proved wrong (no one knows which exceptions the callback throws; the same error, e.g. no file, can be fixable in desktop and environment-related in Web), but that’s not the matter. Every line that contains division can divide by 0, every line that allocates something can run out of memory, every line that uses `operator[]` can exceed the range. Such exceptions can not be checked by definition (and Java does not) — and if they occur, the program is probably in a great trouble. All `ICurlForm` errors belong to this type, and, in my opinion, there’s no point to localize them.
 
 **Why does `ICurl.Clone` keep input/output/header streams in such a state?**
 
