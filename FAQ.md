@@ -26,7 +26,7 @@ Because only one of them — not enough memory — is a programmer-independent r
 
 In some languages (Java) there is a concept named checked exceptions. It divides exceptions into three types: programmer’s overlooks, fixable fails and unfixable fails, and only the 2nd ones are checked. Regarding overlooks: every line that contains division can divide by 0, every line that allocates something can run out of memory, every line that uses `operator[]` can exceed the range. Such exceptions can not be checked by definition — and if they occur, the program is probably in a great trouble. All `ICurlForm` errors belong to this type, and, in my opinion, there’s no point to localize them.
 
-Well, checked exceptions proved wrong, but why: 1) No one knows which exceptions the callback throws; 2) The same error, e.g. no file, can be fixable in desktop and environment-related in Web. These reasons have nothing to do with overlooks.
+Well, checked exceptions proved wrong, but why: 1) No one knows which exceptions the callback throws; 2) The same error, e.g. no file, can be fixable in desktop and unfixable in Web. These reasons have nothing to do with overlooks.
 
 **Why does `ICurl.Clone` keep input/output/header streams in such a state?**
 
