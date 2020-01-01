@@ -29,7 +29,7 @@ UPD 2020. You can find a good OpenSSL that does not require bulky Microsoft runt
 ```
 pacboy sync mingw-w64-i686-openssl mingw-w64-x86_64-openssl
 ```
-cURL too, but i do not recommend it, it’s better to download it at home page.
+cURL too, but I do not recommend it (it consists of multiple DLLS), it’s better to download it at home page.
 
 # More links
 
