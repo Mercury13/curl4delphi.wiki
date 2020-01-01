@@ -15,8 +15,7 @@ Wiki will always lag behind, so the newest documentation is source code itself!
 # Where to get cURL DLLs?
 
 I use those.
-* x86: https://bintray.com/artifact/download/vszakats/generic/curl-7.56.1-win32-mingw.7z
-* x64: https://bintray.com/artifact/download/vszakats/generic/curl-7.56.1-win64-mingw.7z
+* The best cURL builds are at cURL home page. For example, builds by Viktor Szakats proved good.
 * The best OpenSSL (for 2020) is at MSYS2.
 ```
 pacboy sync mingw-w64-i686-openssl mingw-w64-x86_64-openssl
