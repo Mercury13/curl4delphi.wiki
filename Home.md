@@ -25,6 +25,11 @@ ZLIB is compiled into cURL by Viktor Szakáts and unneeded as separate DLL, but 
 
 Warning: as wiki lags behind, some day newer version can appear at [cURL download page](http://curl.haxx.se/download.html). I can only say that I work with 7.56.1, and it is tested somehow.
 
+UPD 2020. You can find a good OpenSSL version that does not require bulky Microsoft runtimes in MSYS2.
+```
+test
+```
+
 # More links
 
 * [[FAQ]]
