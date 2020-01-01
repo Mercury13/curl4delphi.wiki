@@ -27,7 +27,7 @@ Warning: as wiki lags behind, some day newer version can appear at [cURL downloa
 
 UPD 2020. You can find a good OpenSSL version that does not require bulky Microsoft runtimes in MSYS2.
 ```
-test
+pacboy sync mingw-w64-i686-openssl mingw-w64-x86_64-openssl
 ```
 
 # More links
