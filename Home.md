@@ -15,12 +15,12 @@ Wiki will always lag behind, so the newest documentation is source code itself!
 # Where to get cURL DLLs?
 
 I use those.
-* The best cURL builds are at cURL home page. For example, builds by Viktor Szakats proved good.
-* The best OpenSSL (for 2020) is at MSYS2.
+* The best cURL builds are at cURL home page. For example, builds by Viktor Szakats proved good. They do not require bulky Microsoft runtimes.
+* The best OpenSSL (for 2020) is at MSYS2. Also no Microsoft runtimes.
 ```
 pacboy sync mingw-w64-i686-openssl mingw-w64-x86_64-openssl
 ```
-I do not recommend cURL from MSYS, it consists of multiple DLLS. It’s better to download it at home page.
+I do not recommend cURL from MSYS, it consists of multiple DLLS.
 
 “Light” OpenSSL is enough, you need libcrypto, libssl and mcvcr120. **Warning**: install DLLs into OpenSSL binaries directory, they are easier to find, and you’ll forget nothing while deploying your software.
 
