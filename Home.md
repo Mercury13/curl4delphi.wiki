@@ -15,18 +15,18 @@ Wiki will always lag behind, so the newest documentation is source code itself!
 # Where to get cURL DLLs?
 
 I use those.
-* The best cURL builds are at cURL home page. For example, builds by Viktor Szakáts proved good. They do not require bulky Microsoft runtimes.
-* The best OpenSSL (for 2020) is at [MSYS2](http://www.msys2.org/). Also no Microsoft runtimes. Enter in MSYS2 shell (NOT Windows command line!)
+* The best cURL builds are at [cURL download page](http://curl.haxx.se/download.html). For example, builds by Viktor Szakáts proved good. They do not require bulky Microsoft runtimes.
+* The best OpenSSL (for 2020) is at [MSYS2](http://www.msys2.org/). Also no Microsoft runtimes. Enter in MSYS2 shell (**not** Windows command line!)
 ```
 pacboy sync mingw-w64-i686-openssl mingw-w64-x86_64-openssl
 ```
 Do not want to install MSYS because you are not C++ programmer? Scrub [MSYS archives](http://repo.msys2.org/mingw/) for OpenSSL package.
 
-I do not recommend cURL from MSYS, it requires LOTS of external dependencies.
+I **do not** recommend cURL from MSYS, it requires LOTS of external dependencies.
 
 ZLIB is compiled into cURL by Viktor Szakáts and unneeded as separate DLL, but versions from other contributors may require it.
 
-Warning: as wiki lags behind, some day newer version can appear at [cURL download page](http://curl.haxx.se/download.html). I can only say that I work with 7.56.1, and it is tested somehow.
+Warning: wiki will always lag behind. I can only say that I work with 7.56.1, and it is tested somehow.
 
 # More links
 
