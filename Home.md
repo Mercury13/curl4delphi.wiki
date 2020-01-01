@@ -22,8 +22,6 @@ pacboy sync mingw-w64-i686-openssl mingw-w64-x86_64-openssl
 ```
 I do not recommend cURL from MSYS, it consists of multiple DLLS.
 
-“Light” OpenSSL is enough, you need libcrypto, libssl and mcvcr120. **Warning**: install DLLs into OpenSSL binaries directory, they are easier to find, and you’ll forget nothing while deploying your software.
-
 ZLIB is compiled into cURL by Viktor Szakáts and unneeded as separate DLL, but versions from other contributors may require it.
 
 Warning: as wiki lags behind, some day newer version can appear at [cURL download page](http://curl.haxx.se/download.html). I can only say that I work with 7.56.1, and it is tested somehow.
