@@ -22,7 +22,7 @@ pacboy sync mingw-w64-i686-openssl mingw-w64-x86_64-openssl
 ```
 Do not want to install MSYS because you are not C++ programmer? Scrub [MSYS archives](http://repo.msys2.org/mingw/) for OpenSSL package.
 
-I do not recommend cURL from MSYS, it consists of multiple DLLS.
+I do not recommend cURL from MSYS, it requires LOTS of external dependencies.
 
 ZLIB is compiled into cURL by Viktor Szakáts and unneeded as separate DLL, but versions from other contributors may require it.
 
